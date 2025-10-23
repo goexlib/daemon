@@ -18,5 +18,11 @@ func Test_StartDaemonProcess(t *testing.T) {
 		if err != nil {
 			t.Fatal(err)
 		}
+
+	case "darwin":
+		err := StartDaemonProcess("open", []string{"."}, nil)
+		if err != nil {
+			t.Fatal(err)
+		}
 	}
 }

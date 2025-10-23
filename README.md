@@ -8,8 +8,9 @@ Normaly in Go, child process will exit when parent process exitd, sometimes you 
 
 
 Supported OS:
-- Windows (developing)
-- Linux (developing)
+- Windows
+- Linux
+- MacOS
 
 ## Usage
 

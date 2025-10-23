@@ -1,4 +1,4 @@
-//go:build linux
+//go:build linux || darwin
 
 package godaemon
 
@@ -10,9 +10,8 @@ import (
 func startDaemonProcess(name string, args []string, attr *ProcAttr) error {
 	cmd := exec.Command(name, args...)
 	cmd.SysProcAttr = &syscall.SysProcAttr{
-		Setpgid:   true,
-		Pgid:      0,
-		Pdeathsig: syscall.Signal(0),
+		Setpgid: true,
+		Pgid:    0,
 	}
 
 	if attr != nil {

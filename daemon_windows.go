@@ -1,4 +1,4 @@
-package godaemon
+package daemon
 
 import (
 	"os/exec"

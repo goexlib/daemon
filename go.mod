@@ -1,3 +1,3 @@
-module github.com/xuges/godaemon
+module github.com/goexlib/daemon
 
 go 1.20

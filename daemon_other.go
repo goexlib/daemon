@@ -1,6 +1,6 @@
 //go:build linux || darwin
 
-package godaemon
+package daemon
 
 import (
 	"os/exec"

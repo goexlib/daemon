@@ -1,4 +1,4 @@
-# godaemon
+# daemon
 
 ## Overview
 
@@ -21,17 +21,17 @@ Windows:
 ```go
 package main
 
-import "github.com/xuges/godaemon"
+import "github.com/goexlib/daemon"
 
 func main() {
     name := "notepad.exe"
     args := []string{ "test.txt"}
-    attr := &godaemon.ProcAttr {
+    attr := &daemon.ProcAttr{
         Dir: "C:/",
         Env: []string{ "TEST=daemon" },
     }
 
-    err := godaemon.StartDaemonProcess(name, args, attr)
+    err := daemon.StartProcess(name, args, attr)
     if err != nil {
         panic(err)
     }
@@ -43,17 +43,17 @@ Linux:
 ```go
 package main
 
-import "github.com/xuges/godaemon"
+import "github.com/goexlib/daemon"
 
 func main() {
     name := "gedit"
     args := []string{ "test.txt"}
-    attr := &godaemon.ProcAttr {
+    attr := &daemon.ProcAttr {
         Dir: "/tmp",
         Env: []string{ "TEST=daemon" },
     }
 
-    err := godaemon.StartDaemonProcess(name, args, attr)
+    err := daemon.StartProcess(name, args, attr)
     if err != nil {
         panic(err)
     }

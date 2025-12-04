@@ -8,19 +8,19 @@ import (
 func Test_StartDaemonProcess(t *testing.T) {
 	switch runtime.GOOS {
 	case "windows":
-		err := StartDaemonProcess("notepad.exe", nil, nil)
+		err := StartProcess("notepad.exe", nil, nil)
 		if err != nil {
 			t.Fatal(err)
 		}
 
 	case "linux":
-		err := StartDaemonProcess("gedit", nil, nil)
+		err := StartProcess("gedit", nil, nil)
 		if err != nil {
 			t.Fatal(err)
 		}
 
 	case "darwin":
-		err := StartDaemonProcess("open", []string{"."}, nil)
+		err := StartProcess("open", []string{"."}, nil)
 		if err != nil {
 			t.Fatal(err)
 		}
